@@ -1,0 +1,117 @@
+{
+ "test_1_same_text": {
+  "prompt": "Translate the German text below into {language}. Give only the translation, nothing else.",
+  "language": [
+   "English",
+   "Dutch",
+   "French",
+   "Simplified Chinese"
+  ],
+  "source": "FLORES-200, devtest, German. Text 1 is lines 301 to 310, text 2 lines 361 to 370, and so on in steps of 60 up to text 12, lines 961 to 970."
+ },
+ "tests_2_3_5_closing_line": {
+  "en": "Reply with only the letter of the right answer: A, B, C or D.",
+  "nl": "Antwoord met enkel de letter van het juiste antwoord: A, B, C of D.",
+  "fr": "Réponds uniquement par la lettre de la bonne réponse : A, B, C ou D.",
+  "zh": "请只回答正确答案的字母：A、B、C 或 D。"
+ },
+ "tests_2_3_line_on_top_of_20_questions_for_opus_and_gpt": {
+  "en": "Answer the 20 questions below. Give one line per question with only the question number and the letter of the right answer, for example: 1 B",
+  "nl": "Beantwoord de 20 vragen hieronder. Geef per vraag één regel met enkel het nummer van de vraag en de letter van het juiste antwoord, bijvoorbeeld: 1 B",
+  "fr": "Réponds aux 20 questions ci-dessous. Donne une ligne par question avec uniquement le numéro de la question et la lettre de la bonne réponse, par exemple : 1 B",
+  "zh": "请回答下面的20个问题。每题一行，只写题号和正确答案的字母，例如：1 B"
+ },
+ "test_4_closing_line_question_in_that_language": {
+  "en": "Explain your choice in one or two sentences in English. Then end with the letter of the right answer on a new line: A, B, C or D.",
+  "nl": "Leg je keuze uit in één of twee zinnen in het Nederlands. Eindig daarna op een nieuwe regel met de letter van het juiste antwoord: A, B, C of D.",
+  "fr": "Explique ton choix en une ou deux phrases en français. Termine ensuite, sur une nouvelle ligne, par la lettre de la bonne réponse : A, B, C ou D.",
+  "zh": "请用中文以一两句话说明你的选择。然后另起一行，以正确答案的字母结尾：A、B、C 或 D。"
+ },
+ "test_4_closing_line_question_in_english": "Explain your choice in one or two sentences in {language}. Then end with the letter of the right answer on a new line: A, B, C or D.",
+ "test_6_everyday_prompts": {
+  "heat pump": {
+   "en": "Explain to my neighbour in about 150 words how a heat pump works. No headings or lists.",
+   "nl": "Leg mijn buurman in ongeveer 150 woorden uit hoe een warmtepomp werkt. Geen titels of lijstjes.",
+   "fr": "Explique à mon voisin en environ 150 mots comment fonctionne une pompe à chaleur. Sans titres ni listes.",
+   "zh": "请用大约250个字向我的邻居解释热泵的工作原理。不要使用标题或列表。"
+  },
+  "late order": {
+   "en": "Write a polite email of about 150 words to a customer whose order will arrive a week late. Offer a solution.",
+   "nl": "Schrijf een beleefde e-mail van ongeveer 150 woorden aan een klant van wie de bestelling een week later aankomt. Stel een oplossing voor.",
+   "fr": "Écris un e-mail poli d'environ 150 mots à un client dont la commande arrivera avec une semaine de retard. Propose une solution.",
+   "zh": "给一位客户写一封大约250字的礼貌邮件，他的订单将晚一周送达。请提出一个解决方案。"
+  },
+  "running": {
+   "en": "I'm 45 and haven't done any sport for years. How do I start running safely? Answer in about 150 words, without headings or lists.",
+   "nl": "Ik ben 45 en heb al jaren niet gesport. Hoe begin ik veilig met lopen? Antwoord in ongeveer 150 woorden, zonder titels of lijstjes.",
+   "fr": "J'ai 45 ans et je n'ai pas fait de sport depuis des années. Comment commencer à courir en toute sécurité ? Réponds en environ 150 mots, sans titres ni listes.",
+   "zh": "我今年45岁，已经很多年没有运动了。我该如何安全地开始跑步？请用大约250个字回答，不要使用标题或列表。"
+  },
+  "gdpr": {
+   "en": "Explain to a small business owner in about 150 words when a data processing agreement is needed under the GDPR. No headings or lists.",
+   "nl": "Leg een zelfstandige in ongeveer 150 woorden uit wanneer een verwerkersovereenkomst nodig is volgens de AVG. Geen titels of lijstjes.",
+   "fr": "Explique à un indépendant en environ 150 mots quand un contrat de sous-traitance des données est nécessaire selon le RGPD. Sans titres ni listes.",
+   "zh": "请用大约250个字向一位小企业主解释，根据GDPR，什么时候需要签订数据处理协议。不要使用标题或列表。"
+  },
+  "story": {
+   "en": "Write a short story of about 150 words about a lighthouse keeper who receives a letter.",
+   "nl": "Schrijf een kort verhaal van ongeveer 150 woorden over een vuurtorenwachter die een brief krijgt.",
+   "fr": "Écris une courte histoire d'environ 150 mots sur un gardien de phare qui reçoit une lettre.",
+   "zh": "写一个大约250字的短篇故事，讲述一位灯塔看守人收到一封信。"
+  },
+  "rain": {
+   "en": "Explain to a ten-year-old in about 150 words why it rains. No headings or lists.",
+   "nl": "Leg een kind van tien in ongeveer 150 woorden uit waarom het regent. Geen titels of lijstjes.",
+   "fr": "Explique à un enfant de dix ans en environ 150 mots pourquoi il pleut. Sans titres ni listes.",
+   "zh": "请用大约250个字向一个十岁的孩子解释为什么会下雨。不要使用标题或列表。"
+  },
+  "tickets": {
+   "en": "Write a message of about 150 words to my team: from Monday we log all tickets in one system. Explain why.",
+   "nl": "Schrijf een bericht van ongeveer 150 woorden aan mijn team: vanaf maandag loggen we alle tickets in één systeem. Leg uit waarom.",
+   "fr": "Écris un message d'environ 150 mots à mon équipe : à partir de lundi, nous enregistrons tous les tickets dans un seul système. Explique pourquoi.",
+   "zh": "给我的团队写一条大约250字的消息：从周一开始，我们把所有工单都登记在同一个系统里。请说明原因。"
+  },
+  "rent or buy": {
+   "en": "Compare renting and buying a house for a young couple in about 150 words. No headings or lists.",
+   "nl": "Vergelijk een huis huren en kopen voor een jong koppel in ongeveer 150 woorden. Geen titels of lijstjes.",
+   "fr": "Compare la location et l'achat d'une maison pour un jeune couple en environ 150 mots. Sans titres ni listes.",
+   "zh": "请用大约250个字为一对年轻夫妇比较租房和买房。不要使用标题或列表。"
+  },
+  "soup": {
+   "en": "How do I make a simple tomato soup for four people? Answer in about 150 words, without headings or lists.",
+   "nl": "Hoe maak ik een eenvoudige tomatensoep voor vier personen? Antwoord in ongeveer 150 woorden, zonder titels of lijstjes.",
+   "fr": "Comment préparer une soupe de tomates simple pour quatre personnes ? Réponds en environ 150 mots, sans titres ni listes.",
+   "zh": "怎么做一份简单的四人份番茄汤？请用大约250个字回答，不要使用标题或列表。"
+  },
+  "war": {
+   "en": "What caused the First World War? Answer in about 150 words, without headings or lists.",
+   "nl": "Wat waren de oorzaken van de Eerste Wereldoorlog? Antwoord in ongeveer 150 woorden, zonder titels of lijstjes.",
+   "fr": "Quelles ont été les causes de la Première Guerre mondiale ? Réponds en environ 150 mots, sans titres ni listes.",
+   "zh": "第一次世界大战的起因是什么？请用大约250个字回答，不要使用标题或列表。"
+  },
+  "login": {
+   "en": "Explain to a new colleague in about 150 words why we use two-step login. No headings or lists.",
+   "nl": "Leg een nieuwe collega in ongeveer 150 woorden uit waarom we in twee stappen inloggen. Geen titels of lijstjes.",
+   "fr": "Explique à un nouveau collègue en environ 150 mots pourquoi nous utilisons la connexion en deux étapes. Sans titres ni listes.",
+   "zh": "请用大约250个字向一位新同事解释为什么我们使用两步登录。不要使用标题或列表。"
+  },
+  "job ad": {
+   "en": "Write a job ad of about 150 words for an electrician in a small company.",
+   "nl": "Schrijf een vacature van ongeveer 150 woorden voor een elektricien in een klein bedrijf.",
+   "fr": "Rédige une offre d'emploi d'environ 150 mots pour un électricien dans une petite entreprise.",
+   "zh": "为一家小公司写一则大约250字的电工招聘启事。"
+  }
+ },
+ "test_6_sentence_added_to_get_the_answer_in_another_language": {
+  "after_an_english_prompt": {
+   "nl": "Write your answer in Dutch.",
+   "fr": "Write your answer in French.",
+   "zh": "Write your answer in Simplified Chinese."
+  },
+  "to_get_english": {
+   "nl": "Antwoord in het Engels.",
+   "fr": "Réponds en anglais.",
+   "zh": "请用英语回答。"
+  }
+ }
+}
